@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<mavlink>
+  <include>common.xml</include>
+  <messages>
+    <message id="0" name="HEARTBEAT"/>
+    <message id="33" name="GLOBAL_POSITION_INT"/>
+  </messages>
+</mavlink>
